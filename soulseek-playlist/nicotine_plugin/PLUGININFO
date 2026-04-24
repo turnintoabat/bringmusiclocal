@@ -1,0 +1,5 @@
+Name=Soulseek Playlist
+Version=1.0.0
+Summary=Auto-downloads tracks queued by the soulseek-playlist CLI tool
+Description=Watches a queue file written by the soulseek-playlist CLI and automatically searches Soulseek for each track, picking the best result and downloading it.
+Author=soulseek-playlist
